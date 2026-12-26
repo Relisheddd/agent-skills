@@ -17,3 +17,57 @@ Free skills for AI coding agents, built for Claude Code. They are aimed at peopl
 ```bash
 git clone https://github.com/Relisheddd/roblox-analytics-instrumentation ~/.claude/skills/roblox-analytics-instrumentation
 ```
+
+### [Roblox Asset Doctor: Fix Silent Sounds and Animations](https://github.com/Relisheddd/roblox-asset-doctor)
+
+Finds why sounds, animations and other assets fail in your Roblox game and walks you through the fix.
+
+- Reads your scripts and scans them for badly written asset IDs.
+- Asks for the exact error and where it happens when the code is not enough.
+- Checks timing problems such as playing an animation before the character is ready.
+- Walks you through permission and moderation checks in Studio and the Dashboard.
+- Reports what was fixed and what you still need to test.
+
+**Status:** not tested in live Roblox. The scanner cannot verify IDs, permissions or playback, and does not read IDs set only in Studio or in model files.
+
+**Install:**
+
+```bash
+git clone https://github.com/Relisheddd/roblox-asset-doctor ~/.claude/skills/roblox-asset-doctor
+```
+
+### [YouTube Upload Bot: Stop Double Posts (Beta)](https://github.com/Relisheddd/youtube-no-double-posts)
+
+Lets your upload bot re-run after a crash without posting the same video twice.
+
+- Records every upload in a small local ledger before sending it.
+- Resumes an interrupted upload instead of starting over.
+- Stops and asks you when it cannot tell whether a video was posted.
+- Records videos your old bot already posted so they are not sent again.
+- Checks that a finished upload can be found on your channel.
+
+**Status:** it has never uploaded to a real channel. Do one private upload and run verify before unattended use. Contacts Google's YouTube and sign-in servers. Reads your OAuth client and token files. Windows is not supported.
+
+**Install:**
+
+```bash
+git clone https://github.com/Relisheddd/youtube-no-double-posts ~/.claude/skills/youtube-no-double-posts
+```
+
+### [AI Video Pipeline: Don't Pay Twice After a Crash](https://github.com/Relisheddd/video-pipeline-resume-guard)
+
+Saves your paid AI jobs so a crash or re-run does not buy the same clip or voiceover again.
+
+- Lists every paid call in your video script.
+- Saves each job before and after it is sent.
+- Checks on saved jobs instead of buying them again.
+- Stops new jobs that would pass your spending cap.
+- Records jobs you already paid for.
+
+**Status:** not tested with a live provider. Provider billing and retry notes are unverified. The cap uses your estimates and is not a provider-side limit.
+
+**Install:**
+
+```bash
+git clone https://github.com/Relisheddd/video-pipeline-resume-guard ~/.claude/skills/video-pipeline-resume-guard
+```
