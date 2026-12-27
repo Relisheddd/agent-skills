@@ -2,7 +2,7 @@
 
 Free skills for AI coding agents, built for Claude Code. They are for people making Roblox games or automated video channels, and for new Claude Code users.
 
-**[Roblox (3)](#roblox)** · **[Video creation (2)](#video-creation)** · **[Claude basics (1)](#claude-basics)**
+**[Roblox (10)](#roblox)** · **[Video creation (2)](#video-creation)** · **[Claude basics (1)](#claude-basics)**
 
 ## Roblox
 
@@ -49,6 +49,48 @@ Turns ideas and permitted references into original Roblox models, starting with 
 ```bash
 git clone https://github.com/Relisheddd/roblox-original-asset-brief ~/.claude/skills/roblox-original-asset-brief
 ```
+
+### [Roblox Shop Price Checker: Stop Stale Robux Prices (Beta)](https://github.com/Relisheddd/roblox-shop-price-check)
+
+Helps find hard-coded or stale Robux prices in your shop and writes local tests for them.
+
+**Status:** mock-tested only, not run in Roblox Studio. MIT licensed.
+
+### [Roblox Save Failure Tests: Catch Data-Wipe Bugs (Beta)](https://github.com/Relisheddd/roblox-save-failure-tests)
+
+Replays failed and out-of-order saves locally to catch data-loss bugs.
+
+**Status:** mock-tested only, not run in Roblox Studio. MIT licensed.
+
+### [Roblox Receipt Retry Tests: Stop Double Grants (Beta)](https://github.com/Relisheddd/roblox-receipt-retry-tests)
+
+Tests repeated and failed developer product receipts so buyers are granted once.
+
+**Status:** mock-tested only, not run in Roblox Studio. MIT licensed.
+
+### [Roblox Currency Tests: Catch Broken Purchases (Beta)](https://github.com/Relisheddd/roblox-currency-transaction-tests)
+
+Tests shop and currency code for partial charges, negative balances and duplicate rewards.
+
+**Status:** mock-tested only, not run in Roblox Studio. MIT licensed.
+
+### [Roblox Client Request Timeout: Stop Hanging Calls (Beta)](https://github.com/Relisheddd/roblox-client-request-timeout)
+
+Replaces a server wait on a client with a request that times out cleanly.
+
+**Status:** mock-tested only, not run in Roblox Studio. MIT licensed.
+
+### [Roblox Live Event Config Checker (Beta)](https://github.com/Relisheddd/roblox-live-event-config)
+
+Checks timed event settings for bad dates and overlaps before players see them.
+
+**Status:** mock-tested only, not run in Roblox Studio. MIT licensed.
+
+### [Roblox Round Loop State Machine (Beta)](https://github.com/Relisheddd/roblox-round-state-machine)
+
+Turns tangled lobby, countdown and match code into testable states.
+
+**Status:** mock-tested only, not run in Roblox Studio. MIT licensed.
 
 ## Video creation
 
