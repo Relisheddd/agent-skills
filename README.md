@@ -2,7 +2,7 @@
 
 Free skills for AI coding agents, built for Claude Code. They are for people making Roblox games or automated video channels, and for new Claude Code users.
 
-**[Roblox (2)](#roblox)** · **[Video creation (2)](#video-creation)** · **[Claude basics (1)](#claude-basics)**
+**[Roblox (3)](#roblox)** · **[Video creation (2)](#video-creation)** · **[Claude basics (1)](#claude-basics)**
 
 ## Roblox
 
@@ -36,6 +36,18 @@ Finds why sounds, animations and other assets fail in your Roblox game and walks
 
 ```bash
 git clone https://github.com/Relisheddd/roblox-asset-doctor ~/.claude/skills/roblox-asset-doctor
+```
+
+### [Roblox Original Asset Maker (Beta)](https://github.com/Relisheddd/roblox-original-asset-brief)
+
+Turns ideas and permitted references into original Roblox models, starting with a brief you approve.
+
+**Status:** not yet tried in Claude Code or Roblox Studio. Simple static props only. MIT licensed.
+
+**Install:**
+
+```bash
+git clone https://github.com/Relisheddd/roblox-original-asset-brief ~/.claude/skills/roblox-original-asset-brief
 ```
 
 ## Video creation
