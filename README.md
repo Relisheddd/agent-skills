@@ -71,3 +71,14 @@ Saves your paid AI jobs so a crash or re-run does not buy the same clip or voice
 ```bash
 git clone https://github.com/Relisheddd/video-pipeline-resume-guard ~/.claude/skills/video-pipeline-resume-guard
 ```
+
+
+### [Claude Code Starter Pack (Beta)](https://github.com/Relisheddd/claude-code-starter-pack)
+
+**Problem:** you're new to Claude Code and keep hitting limits or redoing work.
+
+**What it does:** five small skills to check usage, ask clearly, pick a model and keep chats lean.
+
+**Status:** savings not measured; not yet tried as installed skills in a live session. MIT licensed.
+
+**Install:** follow the [README](https://github.com/Relisheddd/claude-code-starter-pack#install).
