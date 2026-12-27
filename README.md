@@ -1,8 +1,10 @@
 # Agent Skills
 
-Free skills for AI coding agents, built for Claude Code. They are aimed at people making Roblox games and automated video channels.
+Free skills for AI coding agents, built for Claude Code. They are for people making Roblox games or automated video channels, and for new Claude Code users.
 
-## Published
+**[Roblox (2)](#roblox)** · **[Video creation (2)](#video-creation)** · **[Claude basics (1)](#claude-basics)**
+
+## Roblox
 
 ### [Roblox Analytics Instrumentation](https://github.com/Relisheddd/roblox-analytics-instrumentation)
 
@@ -35,6 +37,8 @@ Finds why sounds, animations and other assets fail in your Roblox game and walks
 ```bash
 git clone https://github.com/Relisheddd/roblox-asset-doctor ~/.claude/skills/roblox-asset-doctor
 ```
+
+## Video creation
 
 ### [YouTube Upload Bot: Stop Double Posts (Beta)](https://github.com/Relisheddd/youtube-no-double-posts)
 
@@ -72,6 +76,7 @@ Saves your paid AI jobs so a crash or re-run does not buy the same clip or voice
 git clone https://github.com/Relisheddd/video-pipeline-resume-guard ~/.claude/skills/video-pipeline-resume-guard
 ```
 
+## Claude basics
 
 ### [Claude Code Starter Pack (Beta)](https://github.com/Relisheddd/claude-code-starter-pack)
 
