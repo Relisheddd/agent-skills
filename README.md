@@ -2,7 +2,7 @@
 
 Free skills for AI coding agents, built for Claude Code. They are for people making Roblox games or automated video channels, and for new Claude Code users.
 
-**[Roblox (10)](#roblox)** · **[Video creation (2)](#video-creation)** · **[Claude basics (1)](#claude-basics)**
+**[Roblox (11)](#roblox)** · **[Video creation (2)](#video-creation)** · **[Claude basics (4)](#claude-basics)**
 
 ## Roblox
 
@@ -92,6 +92,12 @@ Turns tangled lobby, countdown and match code into testable states.
 
 **Status:** mock-tested only, not run in Roblox Studio. MIT licensed.
 
+### [Roblox Network Ownership Guard (Beta)](https://github.com/Relisheddd/roblox-network-ownership-guard)
+
+Plain-Luau helper for testing server-observed ownership and movement samples against your own rules.
+
+**Status:** offline tests only, not run in Roblox Studio; movement limits are assumed. MIT licensed.
+
 ## Video creation
 
 ### [YouTube Upload Bot: Stop Double Posts (Beta)](https://github.com/Relisheddd/youtube-no-double-posts)
@@ -141,3 +147,21 @@ git clone https://github.com/Relisheddd/video-pipeline-resume-guard ~/.claude/sk
 **Status:** savings not measured; not yet tried as installed skills in a live session. MIT licensed.
 
 **Install:** follow the [README](https://github.com/Relisheddd/claude-code-starter-pack#install).
+
+### [Undo Safety Net (Beta)](https://github.com/Relisheddd/undo-safety-net)
+
+Claude Code skill: make restore points and review recovery options before discarding work.
+
+**Status:** not yet tried in live Claude Code. MIT licensed.
+
+### [Beginner Error Helper (Beta)](https://github.com/Relisheddd/beginner-error-helper)
+
+Claude Code skill: explains a coding error in plain English and asks before making one fix.
+
+**Status:** not yet tried in live Claude Code. MIT licensed.
+
+### [Permission Prompt Explainer (Beta)](https://github.com/Relisheddd/permission-prompt-explainer)
+
+Claude Code skill: explains what a permission prompt appears to do before you decide.
+
+**Status:** not yet tried in live Claude Code. MIT licensed.
